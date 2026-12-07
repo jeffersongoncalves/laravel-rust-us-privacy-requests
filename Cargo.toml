@@ -1,0 +1,19 @@
+[package]
+name = "laravel-rust-us-privacy-requests"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "US state privacy consumer requests for Laravel for Rust: deadlines, extensions and appeals per state law, access and portability exports, deletion, overdue checks"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-us-privacy-requests"
+keywords = ["laravel", "privacy", "consumer-requests", "dsar", "appeals"]
+
+[dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
+laravel-rust-privacy = { git = "https://github.com/jeffersongoncalves/laravel-rust-privacy" }
+laravel-rust-us-privacy = { git = "https://github.com/jeffersongoncalves/laravel-rust-us-privacy" }
+serde_json = "1"
+
+[dev-dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
