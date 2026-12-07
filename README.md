@@ -2,6 +2,10 @@
 
 # Laravel Rust US Privacy Requests
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-us-privacy-requests?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-us-privacy-requests/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-us-privacy-requests/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-us-privacy-requests/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-us-privacy-requests?style=flat-square)](LICENSE.md)
+
 Consumer requests under the US state privacy laws for [Laravel for Rust](https://laravel.com/rust). Each request carries the consumer's state. That state's law, from [laravel-rust-us-privacy](https://github.com/jeffersongoncalves/laravel-rust-us-privacy), sets the deadline, its one extension and the appeal window. The crate:
 
 - authenticates the requester;
